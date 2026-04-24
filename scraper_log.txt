@@ -17,3 +17,22 @@ Task: Extract ratings and reviews metrics
 Task: Update README with dependencies
 Task: Make engine asynchronous for speed
 Task: Final release 1.0 of Comparison Engine
+Task: Configure User-Agent headers
+Task: Develop Flipkart parsing logic
+Task: Develop Amazon product block parsing
+Task: Handle Captchas with explicit waits
+Task: Add fuzzy string matching for products
+Task: Map exact item combinations
+Task: Setup headless browser architecture
+Task: Fix pagination scrape limits
+Task: Filter out unavailable products
+Task: Integrate pandas for comparisons
+Task: Build HTML output results table
+Task: Create Flask wrapper for UI
+Task: Refactor scraper proxy rotation
+Task: Add error logging and resilience
+Task: Handle Amazon CAPTCHA logic better
+Task: Extract ratings and reviews metrics
+Task: Update README with dependencies
+Task: Make engine asynchronous for speed
+Task: Final release 1.0 of Comparison Engine
